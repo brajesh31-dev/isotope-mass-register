@@ -1,0 +1,9 @@
+# Numerical model and bounds
+
+There are exactly 10,000 hypothetical tokens for each selected element. NIST representative fractions are encoded as integer parts of 100,000 (C [98930,1070], N [99636,364], Mg [78990,10000,11010]). All selected rows sum to 100,000. Relative mass display retains source decimal strings and parenthetical uncertainties; arithmetic uses central numeric values and no uncertainty propagation.
+
+Baseline tokens are computed by integer largest remainder: floor(parts/10), then allocate residual tokens by decreasing remainder, ties in source order. The NIST representative mean uses parts/100,000 instead of rounded counts. Nitrogen baseline rounding leaves a small difference; this is an explicit arithmetic demonstration, not a measurement.
+
+For k isotope rows, the first k−1 integer counts are independent. At any change the maximum is 10,000 minus the other independent counts; the last count is 10,000 minus their sum. Invalid inputs throw or are clamped to a permitted count; nothing can produce a negative derived value. Weighted mean = Σ(count_i·mass_i)/10,000. The geometry uses x=600·prior cumulative count/10,000 and width=600·count/10,000 (SVG origin offset10). All segments exactly partition the conceptual width600, including zero-width segments. This is a count representation, not a mass area representation.
+
+Element selection initializes its reference count and clears history. Only a changed Apply adds history (32 maximum); Undo restores prior applied and draft; Reset opens current reference count. No physical preparation, enrichment, reaction, separation, laboratory advice or experiment is modeled.
