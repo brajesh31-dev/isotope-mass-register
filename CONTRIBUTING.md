@@ -1,0 +1,3 @@
+# Contributing
+
+Verify source values, isotope precision and unit definitions directly from the stated official tables. Preserve source fraction rounding and independent count arithmetic; never conflate counted or representative means with actual measurements. Maintain native accessible controls, independent numerical and geometry checks and original artwork. Do not introduce radioactive processes, lab methods, material production, enrichment, separation, medical claims, personal data or runtime services.
