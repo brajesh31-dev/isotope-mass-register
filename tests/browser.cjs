@@ -80,7 +80,23 @@ async function run(browser,url,width,motion){
   await p.locator("#element").selectOption({value:"carbon"});
   assert.equal(await read("mean"),"12.010736 u");
   assert.equal(await read("derived"),"C-13 derived tokens: 107");
-  assert.ok(await p.evaluate(()=>document.documentElement.scrollWidth<=innerWidth));
+  const layout=await p.evaluate(()=>{
+    const w=innerWidth;
+    return {viewport:w,scrollWidth:document.documentElement.scrollWidth,
+      offenders:[...document.querySelectorAll("body *")].filter(el=>{
+        const r=el.getBoundingClientRect();
+        return !el.closest(".tablewrap")&&(r.right>w+1||r.left<-1);
+      }).map(el=>{
+        const r=el.getBoundingClientRect();
+        return {name:el.tagName,id:el.id,left:r.left,right:r.right,width:r.width};
+      }).slice(0,20),
+      tableWidth:document.querySelector(".tablewrap").clientWidth,
+      tableScroll:document.querySelector(".tablewrap").scrollWidth};
+  });
+  assert.ok(layout.scrollWidth<=layout.viewport,
+    `Overflow at ${width}px / ${motion}: ${JSON.stringify(layout)}`);
+  if(width<=390)assert.ok(layout.tableScroll>layout.tableWidth,
+    "The full data table remains independently scrollable on narrow screens");
   assert.equal((await p.goto(url+"absent")).status(),404);
   assert.deepEqual(errors,[]);
   await c.close();
