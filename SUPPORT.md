@@ -1,0 +1,3 @@
+# Support
+
+If a number differs, record element, exact independent draft and applied counts, source date and whether the receipt is the fractional representative mean or integer counted baseline. Nitrogen rounding is intentional. This is mathematical education only and cannot interpret a real sample or recommend a physical procedure. Provide browser/viewport and actual/expected behavior in focused issues.
