@@ -1,0 +1,3 @@
+# Security
+
+Static local-only mathematical exercise. No credentials, personal data, backend, measurements, device or remote runtime calls. Inputs are bounded integers over fixed stable-isotope reference rows. DOM text uses textContent and SVG numeric coordinates are derived from conserved counts. Test HTTP server is loopback and serves known files only. Report a reproducible issue via the repository Security tab if available; do not post secrets. No response SLA.
