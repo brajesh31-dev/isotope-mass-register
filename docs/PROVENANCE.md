@@ -1,0 +1,7 @@
+# Provenance
+
+NIST [Atomic Weights and Isotopic Compositions table](https://physics.nist.gov/cgi-bin/Compositions/stand_alone.pl?ascii=ascii&isotype=some) consulted 29 December 2026, selected C-12/C-13, N-14/N-15, Mg-24/Mg-25/Mg-26 only. [Column definitions](https://www.nist.gov/pml/atomic-weights-and-isotopic-compositions-column-descriptions), updated 1 March 2023, describe neutral carbon-12 relative mass scale, representative mole fractions and last-digit uncertainties. NIST's representative data use 2009 composition values; the result is not guaranteed for every natural specimen. No radioactive isotope data is included.
+
+CIAAW [Standard Atomic Weights 2024](https://ciaaw.org/atomic-weights.htm) and [Isotopic Compositions of the Elements 2024](https://ciaaw.org/isotopic-abundances.htm) provide independent context about ranges for normal materials. These are explicitly separate from the NIST central mole fraction inputs. Range text is preserved, not used as independent samples or uncertainty arithmetic.
+
+Official indexed [NASA Space Apps 2025 Deep Dive: Immersive Data Stories from Ocean to Sky](https://www.spaceappschallenge.org/2025/challenges/deep-dive-immersive-data-stories-from-ocean-to-sky/) offers broad inspiration for making scientific data understandable. This arithmetic notebook is not their ocean/VR challenge solution, contest submission, affiliated project or copied participant work. The original source, CSS, diagram and abstract artwork were independently authored; no copyrighted art, NASA logos, audio or official designs copied.
