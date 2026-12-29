@@ -1,0 +1,16 @@
+name: Count or arithmetic discrepancy
+description: Report reproducible count behavior
+title: "[Bug]: "
+body:
+  - type: textarea
+    id: counts
+    attributes:
+      label: Selected element, draft and applied independent counts
+    validations:
+      required: true
+  - type: textarea
+    id: values
+    attributes:
+      label: Expected and actual values, browser and viewport
+    validations:
+      required: true
