@@ -1,0 +1,3 @@
+# Accessibility
+
+Element, independent counts, Apply/Undo/Reset are native selects, range inputs and buttons. Sliders have explicit element/isotope labels and output values; bound changes constrain maximum while derived count is shown as text. Textual source and count table includes semantics, row/column headings, and count values independent of diagram colors. The three SVG bars have labels identifying the corresponding count state. Status conveys draft and applied changes, Undo disabled when empty. Narrow layout stacks sections; wide table scrolls within its own region instead of overflowing the document. No animation, audio or time pressure. Targeted checks are not a formal WCAG certification.
